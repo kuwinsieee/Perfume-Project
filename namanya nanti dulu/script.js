@@ -1,5 +1,10 @@
-AOS.init();
+// Initialize AOS (Animate On Scroll)
+AOS.init({
+  duration: 1000,
+  once: true,
+});
 
+// ========== Smooth Scroll Function ==========
 function scrollToSection(sectionId) {
   const section = document.getElementById(sectionId);
   if (section) {
@@ -10,23 +15,26 @@ function scrollToSection(sectionId) {
   }
 }
 
+// ========== Image Slider ==========
 var slides = document.querySelectorAll(".slide");
 var buttons = document.querySelectorAll(".slider-btn");
-let currentSlide = 1;
+let currentSlide = 0;
 
+// Manual navigation
 var manualNav = function (manual) {
   slides.forEach(function (slide) {
     slide.classList.remove("active");
+  });
 
-    buttons.forEach((btn) => {
-      btn.classList.remove("active");
-    });
+  buttons.forEach((btn) => {
+    btn.classList.remove("active");
   });
 
   slides[manual].classList.add("active");
   buttons[manual].classList.add("active");
 };
 
+// Add click event to navigation buttons
 buttons.forEach(function (btn, i) {
   btn.addEventListener("click", function () {
     manualNav(i);
@@ -34,32 +42,42 @@ buttons.forEach(function (btn, i) {
   });
 });
 
-var repeat = function (activeClass) {
-  let active = document.getElementsByClassName("active");
-
+// Auto slide with repeat
+var repeat = function () {
   let i = 1;
+  
   var repeater = function () {
     setTimeout(function () {
-      [...active].forEach(function (activeSlide) {
-        activeSlide.classList.remove("active");
+      slides.forEach(function (slide) {
+        slide.classList.remove("active");
+      });
+      
+      buttons.forEach(function (btn) {
+        btn.classList.remove("active");
       });
 
       slides[i].classList.add("active");
       buttons[i].classList.add("active");
+      
       i++;
 
-      if (slides.length == i) {
+      if (i >= slides.length) {
         i = 0;
       }
-      if (i >= slides.length) {
-        return;
-      }
+      
       repeater();
     }, 5000);
   };
+  
   repeater();
 };
-repeat();
+
+// Start auto-slide
+if (slides.length > 0) {
+  repeat();
+}
+
+// ========== News Data ==========
 
 const newsData = {
   1: {

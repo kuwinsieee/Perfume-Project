@@ -9,21 +9,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Jersey+10&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Outfit:wght@100..900&family=Questrial&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Jersey+10&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Outfit:wght@100..900&family=Questrial&display=swap" rel="stylesheet">
     <title>Scentology</title>
 </head>
 
 <body>
-    <header>
-        <div class="header" >
-            <div style="display: flex;">
-                <a href="index.html" class="header-icon">
-                    <img src="assets/scentology.png" alt="" width="auto" height="80px">
-            </div>
-
-            <!-- <h3 class="title"><a href="index.html">Page</a></h3> -->
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="header-icon">
+                <img src="assets/scentology.png" alt="Scentology Logo" height="70">
+            </a>
             <nav class="nav-menu">
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
@@ -32,208 +28,181 @@
         </div>
     </header>
     
-
+    <!-- Main Content -->
     <main>
+        <!-- Jumbotron Section -->
         <section id="jumbotron">
-            <div data-aos="fade-down"></div>
-            <h1 class="jumbotron-title">Welcome to the World of Scent!</h1>
-            <div>
-                <div data-aos="fade-right"> </div>
-                <h2 class="jumbotron-text">Find your character on perfumes
-            </div>
-
-            <div style="display: flex; justify-content: space-between;">
-                <p></p>
-                <div class="img-container" data-aos="fade-up" data-aos-once="true">
-                    <img class="jumbotron-img" src="assets/perfume_1.jpeg" alt="" width="auto" height="390">
+            <div class="jumbotron-container">
+                <div class="jumbotron-content" data-aos="fade-down">
+                    <h1 class="jumbotron-title">Welcome to the World of Scent!</h1>
+                    <h2 class="jumbotron-text" data-aos="fade-right">Find your character on perfumes</h2>
                 </div>
-            </div>
-            </div>
+                <div class="jumbotron-image" data-aos="fade-up" data-aos-once="true">
+                    <img class="jumbotron-img" src="assets/perfume_1.jpeg" alt="Perfume Bottle" height="390">
+                </div>
             </div>
         </section>
 
-        <h3 class="products">Perfumes that might suit you</h3>
-        <section id="slider" class="section-slider">
-            <div class="image-slider">
-                <div class="slide active">
-                    <img src="assets/baccarat rouge.webp" alt="">
-                    <div class="slide-text">
-                        <h2>Maison Francis Kurkdjian Baccarat Rouge 540 Extrait</h2>
-                        <p>A very luxurious amber-woody scent</p>
-                        <h4>Rp 13.958.640,85</h4>
+        <!-- Luxury Perfumes Section -->
+        <section class="perfume-section">
+            <h3 class="section-title">Perfumes that might suit you</h3>
+            <div class="section-slider">
+                <div class="image-slider">
+                    <!-- Slide 1 -->
+                    <div class="slide active">
+                        <img src="assets/baccarat rouge.webp" alt="Baccarat Rouge 540">
+                        <div class="slide-text">
+                            <h2>Maison Francis Kurkdjian Baccarat Rouge 540 Extrait</h2>
+                            <p>A very luxurious amber-woody scent</p>
+                            <h4>Rp 13.958.640,85</h4>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="slide">
+                        <img src="assets/clive christian.webp" alt="Clive Christian No.1">
+                        <div class="slide-text">
+                            <h2>Clive Christian No.1 Feminine</h2>
+                            <p>Luxurious signature perfume</p>
+                            <h4>Rp 14.150.855,13</h4>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="slide">
+                        <img src="assets/good girl CH.jpg" alt="Carolina Herrera Good Girl">
+                        <div class="slide-text">
+                            <h2>Carolina Herrera Good Girl Eau de Parfum</h2>
+                            <p>Glamour, feminine, suitable for nights or special events</p>
+                            <h4>Rp 1.970.152,23</h4>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="slide">
+                        <img src="assets/miss dior.webp" alt="Miss Dior">
+                        <div class="slide-text">
+                            <h2>Dior Miss Dior Eau de Parfum</h2>
+                            <p>The icon of floral feminine perfume. Smells sweet-romantic</p>
+                            <h4>Rp 1.850.000,00</h4>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5 -->
+                    <div class="slide">
+                        <img src="assets/roja perfume.webp" alt="Roja Diaghilev">
+                        <div class="slide-text">
+                            <h2>Roja Parfums Diaghilev Extrait de Parfum</h2>
+                            <p>Exclusive, nice for you who wants to look different</p>
+                            <h4>Rp 36.603.495,73</h4>
+                        </div>
+                    </div>
+
+                    <!-- Slide 6 -->
+                    <div class="slide">
+                        <img src="assets/yves libre.jpg" alt="YSL Libre">
+                        <div class="slide-text">
+                            <h2>Yves Saint Laurent Libre Eau de Parfum</h2>
+                            <p>Luxury design but suitable for daily</p>
+                            <h4>Rp 1.925.000,00</h4>
+                        </div>
+                    </div>
+
+                    <!-- Slide 7 -->
+                    <div class="slide">
+                        <img src="assets/yves libre intense.webp" alt="YSL Libre Intense">
+                        <div class="slide-text">
+                            <h2>Yves Saint Laurent Libre Intense Eau de Perfume</h2>
+                            <p>More intense than Libre, bold and long-lasting</p>
+                            <h4>Rp 2.655.000,00</h4>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Dots -->
+                    <div class="navigation">
+                        <div class="slider-btn active"></div>
+                        <div class="slider-btn"></div>
+                        <div class="slider-btn"></div>
+                        <div class="slider-btn"></div>
+                        <div class="slider-btn"></div>
+                        <div class="slider-btn"></div>
+                        <div class="slider-btn"></div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <section id="slider" class="section-slider">
-                    <div class="image-slider">
-                        <div class="slide active">
-                            <img src="assets/clive christian.webp" alt="">
-                            <div class="slide-text">
-                                <h2>CliveChristian No.1 Feminine</h2>
-                                <p>Luxurious signature perfume</p>
-                                <h4>Rp 14.150.855,13</h4>
-                            </div>
+        <!-- Local Perfumes Section -->
+        <section class="perfume-section">
+            <h3 class="section-title">Find a local perfumes</h3>
+            <div class="section-slider">
+                <div class="image-slider">
+                    <!-- Slide 1 -->
+                    <div class="slide active">
+                        <img src="assets/HMNS.png" alt="HMNS ORGSM">
+                        <div class="slide-text">
+                            <h2>HMNS ORGSM Eau de Perfume</h2>
+                            <p>Fruity-floral perfume with apple top note, rose/jasmine/peony as the middle notes and lastly vanilla & amber</p>
+                            <h4>Rp 323.000,00</h4>
                         </div>
+                    </div>
 
-                        <section id="slider" class="section-slider">
-                            <div class="image-slider">
-                                <div class="slide active">
-                                    <img src="assets/good girl CH.jpg" alt="">
-                                    <div class="slide-text">
-                                        <h2>Carolina Herrera Good Girl Eau de Parfum</h2>
-                                        <p>Glamour, feminine, suitable for nights or special events</p>
-                                        <h4>Rp.1.970.152,23</h4>
-                                    </div>
-                                </div>
+                    <!-- Slide 2 -->
+                    <div class="slide">
+                        <img src="assets/SAFF & Co.webp" alt="SAFF & Co">
+                        <div class="slide-text">
+                            <h2>SAFF & Co Eau de Perfume</h2>
+                            <p>Local perfume with premium quality and affordable price</p>
+                            <h4>Rp 350.000,00</h4>
+                        </div>
+                    </div>
 
-                                <section id="slider" class="section-slider">
-                                    <div class="image-slider">
-                                        <div class="slide active">
-                                            <img src="assets/miss dior.webp" alt="">
-                                            <div class="slide-text">
-                                                <h2>Dior Miss Dior Eau de Parfum</h2>
-                                                <p>The icon of floral feminine perfume. Smells sweet-romantic</p>
-                                                <h4>Rp 1.850.000,00</h4>
-                                            </div>
-                                        </div>
+                    <!-- Navigation Dots -->
+                    <div class="navigation">
+                        <div class="slider-btn active"></div>
+                        <div class="slider-btn"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                                        <section id="slider" class="section-slider">
-                                            <div class="image-slider">
-                                                <div class="slide active">
-                                                    <img src="assets/roja perfume.webp" alt="">
-                                                    <div class="slide-text">
-                                                        <h2>Roja Parfums Diaghilev Extrait de Parfum</h2>
-                                                        <p>Exclusive, nice for you who wants to look different</p>
-                                                        <h4>Rp 36.603.495,73</h4>
-                                                    </div>
-                                                </div>
+        <!-- News Section -->
+        <section class="news-section">
+            <h2 class="section-title">Find your essentials!</h2>
+            <div id="news-list">
+                <div class="news" onclick="goToNewsDetail(1)">
+                    <img src="assets/dior rose star.webp" alt="Dior Rose Star" />
+                    <p>The launching of Dior's perfume: "Rose Star"</p>
+                    <button class="see-more-button" onclick="goToNewsDetail(1);">See More</button>
+                </div>
 
-                                                <section id="slider" class="section-slider">
-                                                    <div class="image-slider">
-                                                        <div class="slide active">
-                                                            <img src="assets/yves libre.jpg" alt="">
-                                                            <div class="slide-text">
-                                                                <h2>Yves Saint Laurent Libre Eau de Parfum</h2>
-                                                                <p>Luxury design but suitable for daily
-                                                                </p>
-                                                                <h4>Rp 1.925.000,00</h4>
-                                                            </div>
-                                                        </div>
+                <div class="news" onclick="goToNewsDetail(2)">
+                    <img src="assets/summer perfume.jpeg" alt="Summer Perfume Trend" />
+                    <p>Tren Parfum Musim Panas 2025</p>
+                    <button class="see-more-button" onclick="goToNewsDetail(2);">See More</button>
+                </div>
 
-                                                        <section id="slider" class="section-slider">
-                                                            <div class="image-slider">
-                                                                <div class="slide active">
-                                                                    <img src="assets/yves libre intense.webp" alt="">
-                                                                    <div class="slide-text">
-                                                                        <h2>Yves Saint Laurent Libre Intense Eau de
-                                                                            Perfume
-                                                                        </h2>
-                                                                        <p>More intense than Libre, bold and
-                                                                            long-lasting</p>
-                                                                        <h4>Rp 2.655.000,00</h4>
-                                                                    </div>
-                                                                </div>
+                <div class="news" onclick="goToNewsDetail(3)">
+                    <img src="assets/yves libre.jpg" alt="Viral Perfume 2025" />
+                    <p>The most viral perfume for women in 2025</p>
+                    <button class="see-more-button" onclick="goToNewsDetail(3);">See More</button>
+                </div>
 
-                                                                <div class="navigation">
-                                                                    <div class="slider-btn active"></div>
-                                                                    <div class="slider-btn"></div>
-                                                                    <div class="slider-btn"></div>
-                                                                    <div class="slider-btn"></div>
-                                                                    <div class="slider-btn"></div>
-                                                                    <div class="slider-btn"></div>
-                                                                    <div class="slider-btn"></div>
-                                                                </div>
-                                                            </div>
-                                                        </section>
-
-                                                        <h3 class="local-products">Find a local perfumes</h3>
-                                                        <section id="slider2" class="section-slider2">
-                                                            <div class="image-slider2">
-                                                                <div class="slide active2">
-                                                                    <img src="assets/HMNS.png" alt="">
-                                                                    <div class="slide-text2">
-                                                                        <h2>HMNS ORGSM Eau de Perfume</h2>
-                                                                        <p>Fruity-floral perfume with apple top note,
-                                                                            rose/jasmine/peony as the middle notes and
-                                                                            lastly vanilla & amber</p>
-                                                                        <h4>Rp 323.000,00</h4>
-                                                                    </div>
-                                                                </div>
-
-                                                                <section id="slider2" class="section-slider2">
-                                                                    <div class="image-slider2">
-                                                                        <div class="slide active2">
-                                                                            <img src="assets/SAFF & Co.webp" alt="">
-                                                                            <div class="slide-text2">
-                                                                                <h2>HMNS ORGSM Eau de Perfume</h2>
-                                                                                <p>Fruity-floral perfume with apple top
-                                                                                    note,
-                                                                                    rose/jasmine/peony as the middle
-                                                                                    notes and
-                                                                                    lastly vanilla & amber</p>
-                                                                                <h4>Rp 323.000,00</h4>
-                                                                            </div>
-                                                                        </div>
-
-                                                                        <div class="navigation2">
-                                                                            <div class="slider-btn active2"></div>
-                                                                            <div class="slider-btn2"></div>
-                                                                        </div>
-                                                                    </div>
-
-                                                                </section>
-
-                                                                <section>
-                                                                    <h2>Find your essentials!</h2>
-                                                                    <div id="news-list">
-                                                                        <div class="news" onclick="goToNewsDetail(1)">
-                                                                            <img src="Assets/dior rose star.webp"
-                                                                                alt="News Image" />
-                                                                            <p>The launching of Dior's perfume: "Rose
-                                                                                Star"</p>
-                                                                            <button class="see-more-button"
-                                                                                onclick="goToNewsDetail(1);">See
-                                                                                More</button>
-                                                                        </div>
-
-                                                                        <div class="news" onclick="goToNewsDetail(2)">
-                                                                            <img src="Assets/summer perfume.jpeg"
-                                                                                alt="News Image" />
-                                                                            <p>Tren Parfum Musim Panas 2025</p>
-                                                                            <button class="see-more-button"
-                                                                                onclick="goToNewsDetail(2);">See
-                                                                                More</button>
-                                                                        </div>
-
-                                                                        <div class="news" onclick="goToNewsDetail(3)">
-                                                                            <img src="Assets/yves libre.jpg"
-                                                                                alt="News Image" />
-                                                                            <p>The most viral perfume for women in 2025
-                                                                            </p>
-                                                                            <button class="see-more-button"
-                                                                                onclick="goToNewsDetail(3);">See
-                                                                                More</button>
-                                                                        </div>
-
-                                                                        <div class="news" onclick="goToNewsDetail(4)">
-                                                                            <img src="Assets/Channel N5.jpeg"
-                                                                                alt="News Image" />
-                                                                            <p>Generasi Z dan Revolusi Parfum</p>
-                                                                            <button class="see-more-button"
-                                                                                onclick="goToNewsDetail(4);">See
-                                                                                More</button>
-                                                                        </div>
-                                                                </section>
-
-
+                <div class="news" onclick="goToNewsDetail(4)">
+                    <img src="assets/Channel N5.jpeg" alt="Gen Z Perfume Revolution" />
+                    <p>Generasi Z dan Revolusi Parfum</p>
+                    <button class="see-more-button" onclick="goToNewsDetail(4);">See More</button>
+                </div>
+            </div>
+        </section>
     </main>
 
-    
+    <!-- Footer -->
     <footer>
-        <p>&copy;2025 Scentology. All Rights Reserved. </p>
+        <p>&copy; 2025 Scentology. All Rights Reserved.</p>
     </footer>
 
-</body>
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="script.js"></script>
+</body>
 </html>
