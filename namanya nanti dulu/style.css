@@ -1,0 +1,271 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Noto Sans", sans-serif;
+}
+
+.header {
+  background-color: rgb(50, 78, 205);
+  position: fixed;
+  top: 0;
+}
+
+.header-icon {
+  width: 180px;
+  height: auto;
+  position: absolute;
+  top: 10px;
+  left: 20px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: fixed;
+  right: 30px;
+  top: 40px;
+}
+
+header nav a {
+  color: rgb(226, 147, 147);
+  text-decoration: none;
+  font-size: 17px;
+}
+
+header nav a:hover {
+  color: #ddd;
+}
+
+.jumbotron-img {
+  background-color: rgb(194, 120, 120);
+  text-align: right;
+  border-radius: 130px;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+  margin-top: -150px;
+  margin-right: 100px;
+}
+
+.jumbotron-title {
+  font-size: 40px;
+  margin-top: 200px;
+  margin-left: 60px;
+}
+
+.jumbotron-text {
+  font-size: 27px;
+  margin-top: 10px;
+  margin-left: 60px;
+}
+
+.products {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.section-slider {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.image-slider {
+  position: relative;
+  width: 640px;
+  height: 426px;
+  margin-top: 20px;
+}
+
+.slide {
+  width: 100%;
+  position: absolute;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  clip-path: circle(0% at 0 50%);
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.slide-text {
+  position: absolute;
+  bottom: 50px;
+  left: 30px;
+  background-color: rgba(220, 220, 220, 0.609);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.slide-text h2 {
+  font-size: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+.slide-text p {
+  font-size: 15px;
+  padding: 0;
+  margin: 0;
+}
+
+.navigation {
+  position: absolute;
+  display: flex;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.slider-btn {
+  background-color: rgb(227, 155, 155);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 0 5px;
+}
+.active {
+  opacity: 1;
+}
+
+.slide.active {
+  clip-path: circle(150% at 0 50%);
+  transition: 2s;
+  transition-property: clip-path;
+}
+
+.slider-btn.active {
+  background-color: rgb(38, 70, 83);
+}
+
+.local-products {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  margin-top: 200px;
+}
+
+/* local perfumes */
+
+.section-slider2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.image-slider2 {
+    position: relative;
+    width: 640px;
+    height: 426px;
+    margin-top: 20px;
+}
+
+.slide2 {
+    width: 100%;
+    position: absolute;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    clip-path: circle(0% at 0 50%)
+}
+
+.slide img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.slide-text2 {
+    position: absolute;
+    bottom: 50px;
+    left: 30px;
+    background-color: rgba(220, 220, 220, 0.609);
+    padding: 15px ;
+    border-radius: 10px;
+}
+
+.slide-text h2 {
+    font-size: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+.slide-text p {
+    font-size: 15px;
+    padding: 0;
+    margin: 0;
+}
+
+.navigation2 {
+    position: absolute;
+    display: flex;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.slider-btn2 {
+    background-color: rgb(227, 155, 155);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin: 0 5px;
+}
+.active {
+    opacity: 1;
+}
+
+.slide.active2 {
+    clip-path: circle(150% at 0 50%);
+    transition: 2s;
+    transition-property: clip-path;
+}
+
+.slider-btn.active2 {
+    background-color: rgb(38, 70, 83);
+}
+
+#news-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px; 
+}
+
+.news {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 16px; 
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.news img {
+  max-width: 123px;
+  height: 82px;
+  border-radius: 5px;
+}
+
+.news:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.news-title {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+footer {
+  text-align: center;
+  padding: 8px; 
+  color: black;
+  background-color: rgb(227, 155, 155);
+  margin-top: 2000px;
+}
