@@ -9,7 +9,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Jersey+10&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Outfit:wght@100..900&family=Questrial&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Jersey+10&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Outfit:wght@100..900&family=Questrial&display=swap"
+        rel="stylesheet">
     <title>Scentology</title>
 </head>
 
@@ -23,11 +25,11 @@
             <nav class="nav-menu">
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="details.html">Details</a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
             </nav>
         </div>
     </header>
-    
+
     <!-- Main Content -->
     <main>
         <!-- Jumbotron Section -->
@@ -47,7 +49,7 @@
         <section class="perfume-section">
             <h3 class="section-title">Perfumes that might suit you</h3>
             <div class="section-slider">
-                <div class="image-slider">
+                <div class="image-slider" id="luxury-slider">
                     <!-- Slide 1 -->
                     <div class="slide active">
                         <img src="assets/baccarat rouge.webp" alt="Baccarat Rouge 540">
@@ -136,13 +138,14 @@
         <section class="perfume-section">
             <h3 class="section-title">Find a local perfumes</h3>
             <div class="section-slider">
-                <div class="image-slider">
+                <div class="image-slider" id="local-slider">
                     <!-- Slide 1 -->
                     <div class="slide active">
                         <img src="assets/HMNS.png" alt="HMNS ORGSM">
                         <div class="slide-text">
                             <h2>HMNS ORGSM Eau de Perfume</h2>
-                            <p>Fruity-floral perfume with apple top note, rose/jasmine/peony as the middle notes and lastly vanilla & amber</p>
+                            <p>Fruity-floral perfume with apple top note, rose/jasmine/peony as the middle notes and
+                                lastly vanilla & amber</p>
                             <h4>Rp 323.000,00</h4>
                         </div>
                     </div>
@@ -170,25 +173,25 @@
         <section class="news-section">
             <h2 class="section-title">Find your essentials!</h2>
             <div id="news-list">
-                <div class="news" onclick="goToNewsDetail(1)">
+                <div class="news">
                     <img src="assets/dior rose star.webp" alt="Dior Rose Star" />
                     <p>The launching of Dior's perfume: "Rose Star"</p>
                     <button class="see-more-button" onclick="goToNewsDetail(1);">See More</button>
                 </div>
 
-                <div class="news" onclick="goToNewsDetail(2)">
+                <div class="news">
                     <img src="assets/summer perfume.jpeg" alt="Summer Perfume Trend" />
                     <p>Tren Parfum Musim Panas 2025</p>
                     <button class="see-more-button" onclick="goToNewsDetail(2);">See More</button>
                 </div>
 
-                <div class="news" onclick="goToNewsDetail(3)">
+                <div class="news">
                     <img src="assets/yves libre.jpg" alt="Viral Perfume 2025" />
                     <p>The most viral perfume for women in 2025</p>
                     <button class="see-more-button" onclick="goToNewsDetail(3);">See More</button>
                 </div>
 
-                <div class="news" onclick="goToNewsDetail(4)">
+                <div class="news">
                     <img src="assets/Channel N5.jpeg" alt="Gen Z Perfume Revolution" />
                     <p>Generasi Z dan Revolusi Parfum</p>
                     <button class="see-more-button" onclick="goToNewsDetail(4);">See More</button>
@@ -205,4 +208,5 @@
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
